@@ -1,0 +1,70 @@
+<!-- Сайт розробив студент Олександр Літинський, група ФЕМП3-13 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакти | AURACOFFEE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">AURA<span>COFFEE</span></a>
+        <div class="nav-menu">
+            <a href="index.html" class="nav-btn">Головна</a>
+            <a href="services.html" class="nav-btn">Меню</a>
+            <a href="contacts.html" class="nav-btn active">Контакти</a>
+        </div>
+    </div>
+</nav>
+
+<section class="contact-full">
+    <div class="contact-card-glass">
+
+        <div class="contact-left">
+            <h2>Контактна інформація</h2>
+
+            <div class="c-info-row">
+                📍 <span>м. Київ, вул. Велика Васильківська, 42</span>
+            </div>
+
+            <div class="c-info-row">
+                📞 <span>+38 (044) 777-88-99</span>
+            </div>
+
+            <div class="c-info-row">
+                🕒 <span>Щодня з 08:00 до 22:00</span>
+            </div>
+
+            <p class="contact-note">
+                Ми завжди відкриті до запитань, пропозицій та співпраці.
+                Напишіть нам — і ми з радістю відповімо.
+            </p>
+        </div>
+
+        <div class="contact-right">
+            <form onsubmit="event.preventDefault(); alert('Дякуємо! Ваше повідомлення успішно надіслано.')">
+
+                <input type="text" placeholder="Ваше ім’я" required>
+                <input type="email" placeholder="Електронна пошта" required>
+                <textarea placeholder="Ваше повідомлення..." rows="5"></textarea>
+
+                <button type="submit" class="btn-submit-order">
+                    Надіслати повідомлення
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+    <p>
+        Розробник: <strong>Олександр Літинський</strong> | Група ФЕМП 3-13 | © 2025
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!-- Сайт розробив студент Олександр Літинський, група ФЕМП3-13 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Меню | AURACOFFEE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">AURA<span>COFFEE</span></a>
+        <div class="nav-menu">
+            <a href="index.html" class="nav-btn">Головна</a>
+            <a href="services.html" class="nav-btn active">Меню</a>
+            <a href="contacts.html" class="nav-btn">Контакти</a>
+        </div>
+    </div>
+</nav>
+
+<main class="menu-layout-container">
+
+    <div class="menu-header-text">
+        <h1>Добірна Specialty кава</h1>
+        <p>
+            Ретельно відібрана колекція напоїв та десертів,
+            створених за стандартами specialty-індустрії
+        </p>
+    </div>
+
+    <div class="menu-flex-wrapper">
+
+        <div id="catalog" class="catalog-grid-3">
+            <!-- Товари динамічно додаються через JavaScript -->
+        </div>
+
+        <aside class="sticky-cart">
+            <div class="cart-box">
+                <h3>Ваше замовлення</h3>
+
+                <div id="cart-list" class="cart-scroll-area">
+                    <p class="empty-msg">
+                        Ви ще нічого не обрали.<br>
+                        Додайте позиції з меню, щоб сформувати замовлення.
+                    </p>
+                </div>
+
+                <div class="cart-total-info">
+                    <p>
+                        Загальна сума:
+                        <span id="total-price">0</span> грн
+                    </p>
+
+                    <div class="cart-actions">
+                        <button class="btn-clear-cart" onclick="cartLogic.clear()">
+                            Очистити кошик
+                        </button>
+                        <button class="btn-submit-order" onclick="cartLogic.submit()">
+                            Підтвердити замовлення
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+    </div>
+</main>
+
+<script src="script.js"></script>
+<footer class="footer">
+    <p>
+        Розробник: <strong>Олександр Літинський</strong> | Група ФЕМП 3-13 | © 2025
+    </p>
+</footer>
+
+</body>
+</html>
